@@ -1,5 +1,5 @@
 [project]
-name = "minimax-h3-motioncache"
+name = "melite-minimax-h3-motioncache-fastvae"
 version = "1.0.0"
 description = "Motion-aware denoising cache and batched VAE decoder for MiniMax H3 in ComfyUI"
 # Version display + package identity for ComfyUI-Manager (it reads
@@ -18,5 +18,5 @@ Repository = "https://github.com/JayDataEngineer/ComfyUI-MiniMax-H3-MotionCache-
 
 [tool.comfy]
 PublisherId = "data-engineer"
-DisplayName = "MiniMax H3 MotionCache"
+DisplayName = "MiniMax H3 MotionCache FastVAE"
 Icon = ""
